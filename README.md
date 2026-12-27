@@ -43,7 +43,7 @@ Copy `.env.example` to `.env.local` to configure environment variables.
 ## Project structure
 
 ```text
-public/images/         official logo + mascot crop, project images (concepts)
+public/images/         official logo + mascot crop (project images added per real case study)
 src/app/               pages, layout, preloader wiring, template (page
                        transitions), loading UI, API route, sitemap, robots,
                        OG image, icon.png
@@ -64,7 +64,7 @@ These are intentionally **not** invented. Fill them in when available:
 | Business email | `SITE.email` in `src/data/site.ts` |
 | Social media links | `SITE.socials` in `src/data/site.ts` |
 | Domain / deployment URL | `NEXT_PUBLIC_SITE_URL` in `.env.local` |
-| Real client projects | `src/data/projects.ts` (currently clearly-marked **concept** projects) |
+| Real client projects | `src/data/projects.ts` (currently **empty** — site shows an honest "coming soon" state) |
 | Testimonials | `src/components/home/TestimonialsSection.tsx` (honest empty state) |
 | Team member names / roles | `src/app/about/page.tsx` (honest placeholder) |
 | Final tagline | `SITE.tagline` in `src/data/site.ts` |
