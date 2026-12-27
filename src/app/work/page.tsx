@@ -43,7 +43,7 @@ export default function WorkPage() {
                       alt={`${project.title} — concept project preview`}
                       width={1200}
                       height={750}
-                      unoptimized
+                      sizes="(min-width: 768px) 50vw, 100vw"
                       className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                     />
                     <span className="absolute left-4 top-4 rounded-full bg-charcoal px-3 py-1.5 text-xs font-semibold text-white">

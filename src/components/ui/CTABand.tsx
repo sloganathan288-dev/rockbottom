@@ -39,7 +39,7 @@ export default function CTABand({
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 rounded-full bg-charcoal px-7 py-3.5 text-sm font-semibold text-white transition-transform hover:-translate-y-0.5 sm:text-base"
+              className="btn-shine inline-flex items-center gap-2 rounded-full bg-charcoal px-7 py-3.5 text-sm font-semibold text-white transition-transform hover:-translate-y-0.5 sm:text-base"
             >
               Start a Project
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
@@ -48,7 +48,7 @@ export default function CTABand({
               href={whatsappLink()}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full border border-charcoal/25 bg-white/80 px-7 py-3.5 text-sm font-semibold text-charcoal backdrop-blur transition-transform hover:-translate-y-0.5 sm:text-base"
+              className="btn-shine inline-flex items-center gap-2 rounded-full border border-charcoal/25 bg-white/80 px-7 py-3.5 text-sm font-semibold text-charcoal backdrop-blur transition-transform hover:-translate-y-0.5 sm:text-base"
             >
               <MessageCircle className="h-4 w-4" aria-hidden="true" />
               Chat on WhatsApp

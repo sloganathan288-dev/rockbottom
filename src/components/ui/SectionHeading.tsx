@@ -16,7 +16,7 @@ export default function SectionHeading({
   const centered = align === "center";
 
   return (
-    <Reveal className={`max-w-2xl ${centered ? "mx-auto text-center" : ""}`}>
+    <Reveal blur className={`max-w-2xl ${centered ? "mx-auto text-center" : ""}`}>
       <p className="font-mono text-xs font-medium uppercase tracking-[0.2em] text-brand-dark">
         {eyebrow}
       </p>

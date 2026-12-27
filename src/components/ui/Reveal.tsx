@@ -9,17 +9,20 @@ type RevealProps = {
   delay?: number;
   /** Initial vertical offset in px. */
   y?: number;
+  /** Add a subtle blur-in effect. */
+  blur?: boolean;
   className?: string;
 };
 
 /**
- * Lightweight scroll-reveal wrapper (fade + slide up).
+ * Lightweight scroll-reveal wrapper (fade + slide up, optional blur-in).
  * Respects the user's reduced-motion preference.
  */
 export default function Reveal({
   children,
   delay = 0,
   y = 24,
+  blur = false,
   className = "",
 }: RevealProps) {
   const reduceMotion = useReducedMotion();
@@ -28,11 +31,14 @@ export default function Reveal({
     return <div className={className}>{children}</div>;
   }
 
+  const from = { opacity: 0, y, ...(blur ? { filter: "blur(8px)" } : {}) };
+  const to = { opacity: 1, y: 0, ...(blur ? { filter: "blur(0px)" } : {}) };
+
   return (
     <motion.div
       className={className}
-      initial={{ opacity: 0, y }}
-      whileInView={{ opacity: 1, y: 0 }}
+      initial={from}
+      whileInView={to}
       viewport={{ once: true, margin: "-60px" }}
       transition={{ duration: 0.55, delay, ease: [0.21, 0.47, 0.32, 0.98] }}
     >

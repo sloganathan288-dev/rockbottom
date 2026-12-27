@@ -39,11 +39,11 @@ export default function Logo({
         <Image
           src="/images/logo/logo.png"
           alt={`${SITE.name} logo`}
-          width={72}
-          height={72}
-          unoptimized
+          width={144}
+          height={144}
           priority
-          className={`${markClass} rounded-xl object-contain`}
+          sizes="40px"
+          className={`${markClass} rounded-xl object-cover`}
           onError={() => setImgFailed(true)}
         />
       ) : (

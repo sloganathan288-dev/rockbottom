@@ -14,6 +14,20 @@ maintenance services.
 - **Motion** (animations) + **Lucide React** (icons)
 - `next/font` for Space Grotesk / Inter / JetBrains Mono
 
+## Highlights
+
+- **Brand intro / preloader** — first-visit loading screen: mascot drop-in,
+  letter-by-letter wordmark reveal, progress counter, upward wipe reveal
+  (once per session, skipped for reduced-motion users)
+- **Glassmorphism** — glass surfaces on the navbar, floating hero chips and
+  CTAs (`glass` / `glass-on-blue` utilities in `globals.css`)
+- **Scroll animations** — blur-in section reveals, word-by-word hero
+  headline, parallax mascot, scroll progress bar, page fade transitions
+- **Marquee strip** — alternating solid/outlined keyword band below the hero
+- **Button shine sweep** on primary CTAs
+- **Image optimization** — `next/image` + sharp with responsive `sizes`
+- Colors sampled from the official logo (`#1AB2FE` sky blue)
+
 ## Getting started
 
 ```bash
@@ -29,12 +43,14 @@ Copy `.env.example` to `.env.local` to configure environment variables.
 ## Project structure
 
 ```text
-public/images/         logo, mascot and project images (placeholders — replace!)
-src/app/               pages, layout, API route, sitemap, robots, OG image
+public/images/         official logo + mascot crop, project images (concepts)
+src/app/               pages, layout, preloader wiring, template (page
+                       transitions), loading UI, API route, sitemap, robots,
+                       OG image, icon.png
 src/components/
-  layout/              Navbar, Footer
+  layout/              Navbar, Footer, Preloader (brand intro)
   home/                Hero + homepage sections
-  ui/                  Reveal, SectionHeading, buttons, forms, CTABand
+  ui/                  Reveal, SectionHeading, Marquee, buttons, forms, CTABand
 src/data/              site config, services, projects, process
 ```
 
@@ -45,7 +61,6 @@ These are intentionally **not** invented. Fill them in when available:
 | Item | Where to update |
 | --- | --- |
 | Official brand spelling (ROCK BOTTOM vs ROCKBUTTOM) | `src/data/site.ts` + logo files |
-| Real logo + mascot images | `public/images/logo/logo.png`, `public/images/mascot/mascot.png` |
 | Business email | `SITE.email` in `src/data/site.ts` |
 | Social media links | `SITE.socials` in `src/data/site.ts` |
 | Domain / deployment URL | `NEXT_PUBLIC_SITE_URL` in `.env.local` |
@@ -55,6 +70,10 @@ These are intentionally **not** invented. Fill them in when available:
 | Final tagline | `SITE.tagline` in `src/data/site.ts` |
 
 **Never present concept projects or placeholder content as real client work.**
+
+> ✅ The official logo has been installed at `public/images/logo/logo.png`
+> (favicon `src/app/icon.png` is generated from it; the hero mascot is a
+> text-free crop of the same file).
 
 ## Contact form
 

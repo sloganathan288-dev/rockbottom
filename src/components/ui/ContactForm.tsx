@@ -223,7 +223,7 @@ export default function ContactForm() {
       <button
         type="submit"
         disabled={state === "submitting"}
-        className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-brand px-7 py-3.5 text-base font-semibold text-charcoal transition-all hover:bg-brand-light hover:shadow-[0_12px_30px_-12px_rgba(26,177,254,0.8)] disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
+        className="btn-shine mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-brand px-7 py-3.5 text-base font-semibold text-charcoal transition-all hover:bg-brand-light hover:shadow-[0_12px_30px_-12px_rgba(26,178,254,0.8)] disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
       >
         {state === "submitting" ? (
           <>

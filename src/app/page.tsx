@@ -1,4 +1,5 @@
 import Hero from "@/components/home/Hero";
+import Marquee from "@/components/ui/Marquee";
 import WhyUs from "@/components/home/WhyUs";
 import ServicesSection from "@/components/home/ServicesSection";
 import ProjectsSection from "@/components/home/ProjectsSection";
@@ -12,6 +13,7 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <Marquee />
       <WhyUs />
       <ServicesSection />
       <ProjectsSection />
