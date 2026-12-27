@@ -37,14 +37,14 @@ export default function AboutSection() {
               <div className="mt-6 space-y-4 text-base leading-relaxed text-charcoal/70">
                 <p>
                   We started out freelancing together — a small team combining
-                  development, design and video editing under one roof. As the
+                  development, design and content creation under one roof. As the
                   projects grew, so did the idea of building something of our
                   own: an agency brand clients could trust.
                 </p>
                 <p>
                   Today we help businesses launch modern websites, powerful
-                  online stores and creative video content — with the kind of
-                  attention usually reserved for much bigger teams.
+                  online stores and scroll-stopping social content — with the
+                  kind of attention usually reserved for much bigger teams.
                 </p>
               </div>
               <Link

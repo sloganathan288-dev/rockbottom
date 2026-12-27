@@ -1,9 +1,22 @@
-import { Clapperboard, Code2, Server, ShoppingBag } from "lucide-react";
+import {
+  CalendarRange,
+  Clapperboard,
+  Code2,
+  Megaphone,
+  Palette,
+  TrendingUp,
+} from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
+/**
+ * The official service catalogue, transcribed from the client's service
+ * posters. Update ONLY when the client provides a revised list.
+ */
 export type Service = {
   slug: string;
   title: string;
+  /** Brand motto supplied on the poster, when available. */
+  tagline?: string;
   short: string;
   description: string;
   features: string[];
@@ -12,68 +25,112 @@ export type Service = {
 
 export const SERVICES: Service[] = [
   {
-    slug: "web-development",
-    title: "Web Development",
-    short: "Modern business, company, portfolio and landing page websites.",
+    slug: "website-development",
+    title: "Website Development",
+    short:
+      "Professional e-commerce and portfolio websites designed for your business.",
     description:
-      "We design and build fast, responsive websites that give your business a professional presence online. Every site is crafted around your goals, your brand and the customers you want to reach.",
+      "Build your digital presence with professional websites designed for your business — from portfolio sites to full e-commerce stores. Mobile-friendly, fast and backed by transparent one-time pricing.",
     features: [
-      "Business & company websites",
+      "E-commerce websites",
       "Portfolio websites",
-      "Landing pages",
-      "Custom websites",
-      "Fully responsive designs",
-      "Clean, maintainable code",
+      "Home, About and Contact pages",
+      "WhatsApp contact integration",
+      "Social media links",
+      "Basic SEO",
+      "Mobile, tablet and desktop compatibility",
     ],
     icon: Code2,
   },
   {
-    slug: "ecommerce-solutions",
-    title: "E-commerce Solutions",
-    short: "Online stores with catalogue, cart and checkout built in.",
+    slug: "social-media-management",
+    title: "Social Media Management",
+    tagline: "Plan • Organize • Grow",
+    short:
+      "Strategic content plans and posting schedules that keep your brand consistent.",
     description:
-      "We build business-oriented online stores with product catalogues, category management, shopping cart and checkout — everything you need to sell online with confidence.",
+      "We plan, organize and grow your brand's social presence — monthly content plans, posting schedules and engaging captions that keep your audience coming back for more.",
     features: [
-      "Online shopping websites",
-      "Product catalogue websites",
-      "Product & category management",
-      "Shopping cart & checkout",
-      "E-commerce functionality",
-      "Business-oriented online stores",
+      "Monthly content planning",
+      "Posting schedule management",
+      "Engaging captions & hashtags",
+      "Monthly content calendar",
+      "Better audience engagement",
+      "On-time delivery",
     ],
-    icon: ShoppingBag,
+    icon: Megaphone,
   },
   {
-    slug: "video-editing",
-    title: "Video Editing",
-    short: "Promos, reels and product videos that hold attention.",
+    slug: "ai-social-designs",
+    title: "AI-Based Social Media Designs",
+    tagline: "Create • Design • Impress",
+    short:
+      "Eye-catching AI-powered post and carousel designs that stop the scroll.",
     description:
-      "From promotional videos to scroll-stopping social media reels, we edit content that tells your story, showcases your products and keeps your audience watching.",
+      "Creative, AI-based social media designs — posts, carousels and profile graphics crafted to make your brand look premium and consistent across every platform.",
     features: [
-      "Promotional videos",
+      "AI-based post designs",
+      "Carousel designs",
+      "Profile optimization",
+      "Consistent brand styling",
+      "Hashtag research",
+      "Fast turnaround",
+    ],
+    icon: Palette,
+  },
+  {
+    slug: "ai-video-creation",
+    title: "AI Video Creation",
+    tagline: "Imagine • Create • Inspire",
+    short:
+      "AI promotional videos and reels that bring your ideas to life.",
+    description:
+      "From concept to final cut, we create AI-powered promotional videos and reels that inspire — perfect for product launches, ads and scroll-stopping social media content.",
+    features: [
+      "AI promotional videos",
       "Social media reels",
-      "Business advertisements",
-      "Product videos",
-      "Marketing videos",
-      "Platform-ready formatting",
+      "Product launch videos",
+      "Platform-ready formats",
+      "One revision per deliverable",
+      "AI-powered production",
     ],
     icon: Clapperboard,
   },
   {
-    slug: "hosting-maintenance",
-    title: "Hosting & Maintenance",
-    short: "Deployment, domains and ongoing technical support.",
+    slug: "seo-content",
+    title: "SEO & Content Optimization",
+    tagline: "Optimize • Rank • Grow",
+    short:
+      "Content and SEO tuning that helps your business get found on Google.",
     description:
-      "We handle the technical side — deployment, domain configuration and hosting setup — and stay available for maintenance and support so your site keeps running smoothly.",
+      "We optimize your content and website for search engines — better rankings, faster pages and content that works as hard as you do.",
     features: [
-      "Website deployment",
-      "Domain configuration",
-      "Hosting setup",
-      "Website maintenance",
-      "Technical support",
-      "Performance & security checks",
+      "Basic SEO setup",
+      "On-page optimization",
+      "Content optimization",
+      "Improved search visibility",
+      "Performance tuning",
+      "Search-friendly structure",
     ],
-    icon: Server,
+    icon: TrendingUp,
+  },
+  {
+    slug: "content-creation",
+    title: "Content Planning & Creation",
+    tagline: "Plan • Create • Grow",
+    short:
+      "The complete monthly content solution — plan, create and grow your brand.",
+    description:
+      "Our Creative Growth monthly package covers it all: content planning, creation (posts, reels & stories), a monthly calendar, posting schedule, captions and basic performance insights — a complete content solution for your brand.",
+    features: [
+      "Monthly content planning",
+      "Posts, reels & stories",
+      "Monthly content calendar",
+      "Posting schedule",
+      "Engaging captions & hashtags",
+      "Basic performance insights",
+    ],
+    icon: CalendarRange,
   },
 ];
 

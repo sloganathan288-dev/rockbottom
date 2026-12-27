@@ -13,20 +13,31 @@ export default function ServicesSection() {
           <SectionHeading
             eyebrow="Our Services"
             title="Everything your business needs to stand out online."
-            description="Four core services, one team — from the first line of code to the final cut of your video."
+            description="Six services, one team — from your first website to daily social content."
           />
-          <Reveal delay={0.1}>
-            <Link
-              href="/services"
-              className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-charcoal/15 px-5 py-2.5 text-sm font-semibold text-charcoal transition-colors hover:border-brand hover:bg-brand-soft"
-            >
-              All services
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
-          </Reveal>
+          <div className="flex shrink-0 flex-wrap gap-3">
+            <Reveal delay={0.1}>
+              <Link
+                href="/pricing"
+                className="inline-flex items-center gap-1.5 rounded-full bg-brand px-5 py-2.5 text-sm font-semibold text-charcoal transition-colors hover:bg-brand-light"
+              >
+                See pricing
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+            </Reveal>
+            <Reveal delay={0.15}>
+              <Link
+                href="/services"
+                className="inline-flex items-center gap-1.5 rounded-full border border-charcoal/15 px-5 py-2.5 text-sm font-semibold text-charcoal transition-colors hover:border-brand hover:bg-brand-soft"
+              >
+                All services
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+            </Reveal>
+          </div>
         </div>
 
-        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {SERVICES.map((service, index) => {
             const Icon = service.icon;
             return (

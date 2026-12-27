@@ -36,8 +36,9 @@ export const metadata: Metadata = {
     "freelance web development",
     "website development",
     "e-commerce development",
-    "video editing services",
-    "website hosting and maintenance",
+    "social media management",
+    "AI content creation",
+    "SEO services India",
     "ROCK BOTTOM",
   ],
   openGraph: {

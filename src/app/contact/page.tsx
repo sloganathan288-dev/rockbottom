@@ -6,7 +6,7 @@ import Reveal from "@/components/ui/Reveal";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Have a project in mind? Contact ROCK BOTTOM — send an enquiry form or chat with us on WhatsApp to start your website, e-commerce or video project.",
+    "Have a project in mind? Contact ROCK BOTTOM — send an enquiry form or chat with us on WhatsApp to start your website, e-commerce or content project.",
 };
 
 export default function ContactPage() {

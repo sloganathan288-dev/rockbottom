@@ -1,10 +1,10 @@
 const MARQUEE_ITEMS = [
-  "Web Development",
+  "Website Development",
   "E-commerce",
-  "Video Editing",
-  "Hosting & Support",
-  "Landing Pages",
-  "Social Reels",
+  "Social Media",
+  "AI Designs",
+  "AI Video Creation",
+  "SEO & Content",
 ];
 
 function MarqueeGroup({ hidden = false }: { hidden?: boolean }) {

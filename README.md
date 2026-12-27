@@ -1,8 +1,8 @@
 # ROCK BOTTOM — Agency Website
 
 Official website for **ROCK BOTTOM**, a freelance digital creative agency
-(India) offering web development, e-commerce, video editing and hosting /
-maintenance services.
+(India) offering website development (e-commerce & portfolio), social media
+management, AI content creation and SEO services.
 
 > Tagline: **We Make Your Digital Ideas Rock.**
 
@@ -25,6 +25,9 @@ maintenance services.
   headline, parallax mascot, scroll progress bar, page fade transitions
 - **Marquee strip** — alternating solid/outlined keyword band below the hero
 - **Button shine sweep** on primary CTAs
+- **Pricing page** (`/pricing`) — real website plans, monthly content
+  packages, Creative Growth package, add-ons and T&Cs from the client's
+  posters (`src/data/pricing.ts` — never invent prices)
 - **Image optimization** — `next/image` + sharp with responsive `sizes`
 - Colors sampled from the official logo (`#1AB2FE` sky blue)
 
@@ -44,14 +47,15 @@ Copy `.env.example` to `.env.local` to configure environment variables.
 
 ```text
 public/images/         official logo + mascot crop (project images added per real case study)
-src/app/               pages, layout, preloader wiring, template (page
-                       transitions), loading UI, API route, sitemap, robots,
+src/app/               pages (incl. /pricing), layout, preloader wiring, template
+                       (page transitions), loading UI, API route, sitemap, robots,
                        OG image, icon.png
 src/components/
   layout/              Navbar, Footer, Preloader (brand intro)
   home/                Hero + homepage sections
-  ui/                  Reveal, SectionHeading, Marquee, buttons, forms, CTABand
-src/data/              site config, services, projects, process
+  ui/                  Reveal, SectionHeading, Marquee, PortfolioEmptyState,
+                       buttons, forms, CTABand
+src/data/              site config, services (real), pricing (real), projects, process
 ```
 
 ## ⚠️ Pending business details

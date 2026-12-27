@@ -9,7 +9,7 @@ import { PROJECTS } from "@/data/projects";
 export const metadata: Metadata = {
   title: "Work",
   description:
-    "Real client projects by ROCK BOTTOM across web development, e-commerce and video — new case studies added as they launch.",
+    "Real client projects by ROCK BOTTOM across website development, e-commerce and social content — new case studies added as they launch.",
 };
 
 /**

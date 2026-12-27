@@ -12,7 +12,7 @@ const HEADLINE_WORDS = ["WE", "MAKE", "YOUR", "DIGITAL", "IDEAS", "ROCK."];
 const FLOATING_CHIPS = [
   { label: "Web Development", position: "left-0 top-6 sm:-left-8" },
   { label: "E-commerce", position: "right-0 top-1/3 sm:-right-6" },
-  { label: "Video Editing", position: "bottom-10 left-2 sm:-left-10" },
+  { label: "AI Content", position: "bottom-10 left-2 sm:-left-10" },
 ];
 
 /**
@@ -82,8 +82,9 @@ export default function Hero() {
             transition={{ duration: 0.55, delay: 0.75 }}
             className="mt-6 max-w-xl text-base leading-relaxed text-charcoal/75 sm:text-lg"
           >
-            We build modern websites, powerful e-commerce experiences and
-            creative video content that help businesses stand out.
+            We build modern websites and powerful e-commerce stores — then
+            keep your brand growing with social media content, AI videos and
+            SEO.
           </motion.p>
 
           <motion.div

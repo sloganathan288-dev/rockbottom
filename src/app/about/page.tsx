@@ -72,11 +72,11 @@ export default function AboutPage() {
                 That&apos;s ROCK BOTTOM — a freelance digital creative agency
                 combining{" "}
                 <strong className="font-semibold text-charcoal">
-                  web development, e-commerce, video editing
+                  website development and social media management
                 </strong>{" "}
-                and{" "}
+                with{" "}
                 <strong className="font-semibold text-charcoal">
-                  website maintenance
+                  AI content creation and SEO
                 </strong>{" "}
                 under one roof. Small enough to care about every project,
                 serious enough to treat it like our reputation depends on it —
@@ -92,10 +92,10 @@ export default function AboutPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeading
             eyebrow="What We Do"
-            title="Four services. One team."
+            title="Six services. One team."
             description="Everything your business needs to show up, sell and grow online."
           />
-          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {SERVICES.map((service, index) => {
               const Icon = service.icon;
               return (

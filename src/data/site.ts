@@ -14,6 +14,7 @@ export type NavLink = {
 export const NAV: NavLink[] = [
   { label: "Home", href: "/" },
   { label: "Services", href: "/services" },
+  { label: "Pricing", href: "/pricing" },
   { label: "Work", href: "/work" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },
@@ -23,7 +24,7 @@ export const SITE = {
   name: "ROCK BOTTOM",
   tagline: "We Make Your Digital Ideas Rock.",
   description:
-    "ROCK BOTTOM is a freelance digital creative agency building modern websites, powerful e-commerce experiences and creative video content for businesses.",
+    "ROCK BOTTOM is a freelance digital creative agency building professional websites and e-commerce stores, plus social media management, AI content creation and SEO for businesses.",
   location: "India",
 
   /** Provided by the client. */

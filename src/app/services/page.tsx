@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { Check } from "lucide-react";
+import Link from "next/link";
+import { ArrowUpRight, Check } from "lucide-react";
 import PageHeader from "@/components/ui/PageHeader";
 import CTABand from "@/components/ui/CTABand";
 import Reveal from "@/components/ui/Reveal";
@@ -8,7 +9,7 @@ import { SERVICES } from "@/data/services";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Web development, e-commerce solutions, video editing, hosting and website maintenance — explore everything ROCK BOTTOM offers your business.",
+    "Website development, social media management, AI designs, AI video creation, SEO and content planning — explore everything ROCK BOTTOM offers your business.",
 };
 
 export default function ServicesPage() {
@@ -17,7 +18,7 @@ export default function ServicesPage() {
       <PageHeader
         eyebrow="Our Services"
         title="Services built to move your business forward."
-        description="Four core services delivered by one collaborative team — designed around your goals, your brand and your customers."
+        description="Six services delivered by one collaborative team — from your first website to daily social content."
       />
 
       <section className="bg-white py-16 lg:py-24">
@@ -43,6 +44,11 @@ export default function ServicesPage() {
                       <h2 className="mt-2 text-2xl font-bold text-charcoal sm:text-3xl">
                         {service.title}
                       </h2>
+                      {service.tagline ? (
+                        <p className="mt-2 text-sm font-semibold text-brand-dark">
+                          {service.tagline}
+                        </p>
+                      ) : null}
                       <p className="mt-4 text-base leading-relaxed text-charcoal/70">
                         {service.description}
                       </p>
@@ -78,6 +84,29 @@ export default function ServicesPage() {
               </Reveal>
             );
           })}
+
+          {/* Pricing teaser */}
+          <Reveal>
+            <div className="flex flex-col items-center gap-5 rounded-3xl bg-brand px-7 py-10 text-center">
+              <p className="font-mono text-xs font-medium uppercase tracking-[0.2em] text-charcoal/70">
+                Plans &amp; Pricing
+              </p>
+              <h2 className="text-2xl font-bold text-charcoal sm:text-3xl">
+                See every plan and price upfront.
+              </h2>
+              <p className="max-w-xl text-sm leading-relaxed text-charcoal/75 sm:text-base">
+                Website development one-time plans from ₹8,000 and monthly
+                content packages from ₹1,999 — pick what fits your business.
+              </p>
+              <Link
+                href="/pricing"
+                className="btn-shine inline-flex items-center gap-2 rounded-full bg-charcoal px-7 py-3.5 text-sm font-semibold text-white transition-transform hover:-translate-y-0.5"
+              >
+                View plans &amp; pricing
+                <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+            </div>
+          </Reveal>
         </div>
       </section>
 
@@ -85,7 +114,7 @@ export default function ServicesPage() {
         <CTABand
           title="NOT SURE WHICH SERVICE YOU NEED?"
           subtitle="TELL US YOUR GOAL — WE'LL RECOMMEND THE PATH."
-          description="Share your business goal and we'll suggest the right mix of website, e-commerce, video and support."
+          description="Share your business goal and we'll suggest the right plan — website, content, or both."
         />
       </div>
     </>
