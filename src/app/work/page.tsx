@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import { ArrowUpRight } from "lucide-react";
 import PageHeader from "@/components/ui/PageHeader";
 import CTABand from "@/components/ui/CTABand";
 import Reveal from "@/components/ui/Reveal";
@@ -45,7 +46,7 @@ export default function WorkPage() {
                     <div className="relative aspect-[16/10] overflow-hidden bg-brand-soft">
                       <Image
                         src={project.image}
-                        alt={`${project.title} — project preview`}
+                        alt={`${project.title} — live homepage preview`}
                         width={1200}
                         height={750}
                         sizes="(min-width: 768px) 50vw, 100vw"
@@ -63,16 +64,18 @@ export default function WorkPage() {
                       <p className="mt-2.5 text-sm leading-relaxed text-charcoal/70">
                         {project.description}
                       </p>
-                      <ul className="mt-4 flex flex-wrap gap-2">
-                        {project.tech.map((tech) => (
-                          <li
-                            key={tech}
-                            className="rounded-full bg-brand-soft px-3 py-1 text-xs font-medium text-charcoal/80"
-                          >
-                            {tech}
-                          </li>
-                        ))}
-                      </ul>
+                      {project.tech && project.tech.length > 0 ? (
+                        <ul className="mt-4 flex flex-wrap gap-2">
+                          {project.tech.map((tech) => (
+                            <li
+                              key={tech}
+                              className="rounded-full bg-brand-soft px-3 py-1 text-xs font-medium text-charcoal/80"
+                            >
+                              {tech}
+                            </li>
+                          ))}
+                        </ul>
+                      ) : null}
                       {project.url ? (
                         <a
                           href={project.url}
@@ -80,7 +83,11 @@ export default function WorkPage() {
                           rel="noopener noreferrer"
                           className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-dark"
                         >
-                          Visit site
+                          View Live Demo
+                          <ArrowUpRight
+                            className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                            aria-hidden="true"
+                          />
                         </a>
                       ) : (
                         <p className="mt-5 text-xs font-medium uppercase tracking-wider text-stone">

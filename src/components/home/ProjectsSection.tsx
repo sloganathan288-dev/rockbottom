@@ -13,6 +13,7 @@ import { PROJECTS } from "@/data/projects";
  */
 export default function ProjectsSection() {
   const hasProjects = PROJECTS.length > 0;
+  const featured = PROJECTS.slice(0, 4);
 
   return (
     <section id="work" className="scroll-mt-24 bg-cloud py-16 lg:py-24">
@@ -27,7 +28,7 @@ export default function ProjectsSection() {
             }
             description={
               hasProjects
-                ? "A selection of real client projects across web design, e-commerce and video."
+                ? "Real client projects across e-commerce, healthcare, dental, real estate, photography and more."
                 : "We're preparing case studies from real client work — no demos, no placeholders. They'll be featured here the moment they're ready."
             }
           />
@@ -46,13 +47,13 @@ export default function ProjectsSection() {
 
         {hasProjects ? (
           <div className="mt-12 grid gap-6 lg:grid-cols-2">
-            {PROJECTS.map((project, index) => (
+            {featured.map((project, index) => (
               <Reveal key={project.slug} delay={(index % 2) * 0.1}>
                 <article className="group h-full overflow-hidden rounded-3xl border border-charcoal/8 bg-white transition-all hover:-translate-y-1.5 hover:border-brand/60 hover:shadow-[0_30px_80px_-50px_rgba(17,24,32,0.55)]">
                   <div className="relative aspect-[16/10] overflow-hidden bg-brand-soft">
                     <Image
                       src={project.image}
-                      alt={`${project.title} — project preview`}
+                      alt={`${project.title} — live homepage preview`}
                       width={1200}
                       height={750}
                       sizes="(min-width: 1024px) 50vw, (min-width: 768px) 50vw, 100vw"
@@ -71,27 +72,44 @@ export default function ProjectsSection() {
                       {project.description}
                     </p>
 
-                    <ul className="mt-4 flex flex-wrap gap-2">
-                      {project.tech.map((tech) => (
-                        <li
-                          key={tech}
-                          className="rounded-full bg-brand-soft px-3 py-1 text-xs font-medium text-charcoal/80"
-                        >
-                          {tech}
-                        </li>
-                      ))}
-                    </ul>
+                    {project.tech && project.tech.length > 0 ? (
+                      <ul className="mt-4 flex flex-wrap gap-2">
+                        {project.tech.map((tech) => (
+                          <li
+                            key={tech}
+                            className="rounded-full bg-brand-soft px-3 py-1 text-xs font-medium text-charcoal/80"
+                          >
+                            {tech}
+                          </li>
+                        ))}
+                      </ul>
+                    ) : null}
 
-                    <Link
-                      href="/work"
-                      className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-dark"
-                    >
-                      View Project
-                      <ArrowUpRight
-                        className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                        aria-hidden="true"
-                      />
-                    </Link>
+                    {project.url ? (
+                      <a
+                        href={project.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-dark"
+                      >
+                        View Live Demo
+                        <ArrowUpRight
+                          className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                          aria-hidden="true"
+                        />
+                      </a>
+                    ) : (
+                      <Link
+                        href="/work"
+                        className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-dark"
+                      >
+                        View Project
+                        <ArrowUpRight
+                          className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                          aria-hidden="true"
+                        />
+                      </Link>
+                    )}
                   </div>
                 </article>
               </Reveal>
